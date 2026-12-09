@@ -21,7 +21,7 @@ const counter = document.getElementById("counter");
 const clearBtn = document.getElementById("clear-completed");
 // Vérification rapide : décommente pour t'assurer qu'aucun n'est null.
 // console.log(form, input, errorMessage, list, counter, clearBtn);
-
+ console.log(form, input, errorMessage, list, counter, clearBtn);
 
 // ---------- Étape 2 : Fonctions de validation (FOURNI – exemple) ----------
 // Elles montrent comment modifier un texte, l'attribut `hidden` et une classe CSS.
@@ -51,22 +51,27 @@ function hideError() {
 function createTodoItem(text, completed = false) {
   const li = document.createElement("li");
   // TODO : si `completed` est vrai, ajoute la classe "completed" au li (classList.add)
-
+ if (completed) {
+    li.classList.add("completed");
+  }
   const checkbox = document.createElement("input");
   checkbox.type = "checkbox";
   // TODO : règle checkbox.checked pour qu'elle corresponde à `completed`
-
-  const span = document.createElement("span");
+checkbox.checked = completed;
+const span = document.createElement("span");
   span.className = "todo-text";
   // TODO : mets `text` dans le span (utilise textContent, pas innerHTML)
-
+span.textContent = text;
   // TODO : crée le <button> de suppression :
   //   - className "delete-btn"
   //   - type "button"
   //   - textContent "✕"
-
+const deleteBtn = document.createElement("button");
+  deleteBtn.className = "delete-btn";
+  deleteBtn.type = "button";
+  deleteBtn.textContent = "✕";
   // TODO : ajoute la checkbox, le span et le bouton au li (li.append(...))
-
+li.append(checkbox, span, deleteBtn);
   return li;
 }
 
