@@ -144,6 +144,10 @@ function updateCounter() {
 
   // TODO : écris le texte dans `counter` (textContent).
   //        Utilise "tâche restante" quand remaining vaut 0 ou 1, "tâches restantes" sinon.
+  counter.textContent =
+    remaining <= 1
+      ? `${remaining} tâche restante`
+      : `${remaining} tâches restantes`;
 }
 
 
@@ -151,8 +155,13 @@ function updateCounter() {
 clearBtn.addEventListener("click", () => {
   // TODO : sélectionne tous les li.completed (querySelectorAll) et supprime-les un par un
   //        (forEach + remove())
+  document.querySelectorAll("li.completed").forEach((item) => {
+    item.remove();
+    });
 
   // TODO : updateCounter() et saveTodos()
+   updateCounter();
+  saveTodos();
 });
 
 
