@@ -12,8 +12,7 @@ le DOM avec JavaScript.
 
 ## 🌐 Démo en ligne
 
-Lien Vercel : À ajouter après le déploiement.
-
+[Voir ma To-Do List](https://tp3jouselie.vercel.app)
 ## 🚀 Fonctionnalités
 
 - Ajouter une nouvelle tâche.
