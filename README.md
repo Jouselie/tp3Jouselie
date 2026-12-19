@@ -13,6 +13,12 @@ le DOM avec JavaScript.
 ## 🌐 Démo en ligne
 
 [Voir ma To-Do List](https://tp3jouselie.vercel.app)
+
+
+## 📂 Dépôt GitHub
+
+https://github.com/Jouselie/tp3Jouselie
+
 ## 🚀 Fonctionnalités
 
 - Ajouter une nouvelle tâche.
